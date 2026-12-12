@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "banner": {
+    "enabled": false,
+    "text": "",
+    "color": "#7C3AED"
+  },
+  "overlays": [
+    {
+      "id": "example",
+      "enabled": false,
+      "text": "Hi",
+      "where": "everywhere",
+      "position": "center",
+      "size": 28,
+      "color": "#FFFFFF",
+      "background": ""
+    }
+  ],
+  "message": {
+    "id": "",
+    "title": "",
+    "text": ""
+  }
+}
